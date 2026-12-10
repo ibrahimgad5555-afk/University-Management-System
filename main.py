@@ -49,7 +49,7 @@ class UniversitySystem:
         for row in records:
             _, course, credits, grade = row
             print(f"Course: {course} | Credits: {credits} | Grade: {grade}")
-            total_points += (float(grade) / 25.0) * credits  # تحويل الدرجة لمعدل من 4
+            total_points += (float(grade) / 25.0) * credits  
             total_credits += credits
         
         gpa = total_points / total_credits if total_credits > 0 else 0
